@@ -27,4 +27,8 @@ As the parameter increases, the attracting fixed point bifurcates into an attrac
 Then the attracting period-two orbit bifurcates into an attracting period-four orbit and a repelling period-two orbit.
 This procedure repeats as the parameter increases.
 [Video](res/PeriodDoubling.mp4 "The Route of Period Doubling")
-[[/res/PeriodDoubling.mp4|The Route of Period Doubling]]
+<video width="100%" controls>
+<source src="Renormalization/PeriodDoubling.mp4" type="video/mp4" />
+The Route of Period Doubling. Your browser does not support the video tag.
+</video>
+
