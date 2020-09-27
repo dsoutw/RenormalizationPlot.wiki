@@ -1,6 +1,6 @@
 # Renormalization-Plots
 
-This is a Python program that can renormalizae maps. 
+This is a Python program that can renormalize unimodal maps. 
 It can renormalize any one-parameter unimodal maps.
 The plan is to also extend the functions to Henon-like maps. 
 The program is released under the GNU General Public License version 3.
