@@ -17,8 +17,8 @@ The third image shows the levels of rescaling.
 [[/res/Gallery3.png|Levels of rescaling]]
 
 ## A three-time renormalizable unimodal map (period 3-2-5 type)
-The map f is period-three renormalizable. The renormalization Rf is period-two renormalizable. The second renormalization (R^2)f is period-five renormalizable.
-The picture shows f, Rf, (R^2)f, and (R^3)f at the same time and includes the topological features of the maps.
+The map f is period-three renormalizable. The renormalization Rf is period-two renormalizable. The second renormalization R<sup>2</sup>f is period-five renormalizable.
+The picture shows f, Rf, R<sup>2</sup>f, and R<sup>3</sup>f at the same time and includes the topological features of the maps.
 [[/res/Gallery4.png|A 3 times renormalizable (period 3-2-5 type) unimodal map]]
 
 ## The Route of Period Doubling.
