@@ -9,7 +9,7 @@ The program is released under the GNU General Public License version 3.
 
 ## A period-three renormalizable unimodal map
 The first two images shows a period-three renormalizable unimodal map.
-The boxes (and vertical lines that define the intervals) are the period intervals that defines the self-return map.  
+The boxes (and vertical lines that define the intervals) are the period intervals that define the self-return map.  
 [[/res/Gallery1.png|A period-tripling renormalizable unimodal map]]
 [[/res/Gallery2.png|The topology of a period-tripling renormalizable unimodal map]]
 
